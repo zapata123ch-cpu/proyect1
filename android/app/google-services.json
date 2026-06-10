@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "880448137854",
+    "project_id": "carmanten-fd80f",
+    "storage_bucket": "carmanten-fd80f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:880448137854:android:42e8749709ae030872c62f",
+        "android_client_info": {
+          "package_name": "com.example.carmanten"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC2WiLNpkTteBZtSWGr46zM74xIvH2OAvg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
